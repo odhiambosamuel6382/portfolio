@@ -42,7 +42,7 @@ st.header("📞 Contact Me")
 
 st.markdown("Want to work with me? Click below:")
 
-st.markdown("[💬 WhatsApp Me](https://wa.me/254700000000)")
-st.markdown("[📧 Email Me](mailto:youremail@gmail.com)")
+st.markdown("[💬 WhatsApp Me](https://wa.me/254745862026)")
+st.markdown("[📧 Email Me](mailto:odhiambosamuel6382@gmail.com)")
 st.markdown("[💻 GitHub](https://github.com/odhiambosamuel6382)")
 st.markdown("[📸 Instagram](https://www.instagram.com/sammy.cally)")
