@@ -37,3 +37,12 @@ st.write("📧 Email: odhiambosamuel6382@gmail.com")
 st.write("📱 Phone / WhatsApp: 0745862026")
 st.write("📍 Narok, Kenya")
 st.write("Want to work with me? Send me a message!")
+
+st.header("📞 Contact Me")
+
+st.markdown("Want to work with me? Click below:")
+
+st.markdown("[💬 WhatsApp Me](https://wa.me/254700000000)")
+st.markdown("[📧 Email Me](mailto:youremail@gmail.com)")
+st.markdown("[💻 GitHub](https://github.com/odhiambosamuel6382)")
+st.markdown("[📸 Instagram](https://www.instagram.com/sammy.cally)")
