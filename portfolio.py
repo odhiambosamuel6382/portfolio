@@ -32,12 +32,6 @@ st.markdown("[👉 View Page](https://www.instagram.com/sammy.cally)")
 
 st.divider()
 
-st.header("Contact Me")
-st.write("📧 Email: odhiambosamuel6382@gmail.com")
-st.write("📱 Phone / WhatsApp: 0745862026")
-st.write("📍 Narok, Kenya")
-st.write("Want to work with me? Send me a message!")
-
 st.header("📞 Contact Me")
 
 st.markdown("Want to work with me? Click below:")
