@@ -20,15 +20,15 @@ st.header("My Projects")
 
 st.subheader("🏥 Hospital Management System")
 st.write("A Python app to manage patients, doctors and appointments.")
-st.link_button("View Code on GitHub", "https://github.com/odhiambosamuel6382/portfolio")
+st.markdown("[👉 View Code on GitHub](https://github.com/odhiambosamuel6382/portfolio)")
 
 st.subheader("📊 Sensor Dashboard")
 st.write("Live dashboard showing temperature and sensor data.")
-st.link_button("View Code on GitHub", "https://github.com/odhiambosamuel6382/portfolio")
+st.markdown("[👉 View Code on GitHub](https://github.com/odhiambosamuel6382/portfolio)")
 
 st.subheader("😂 Palvan Memes")
 st.write("My meme page — funny content that people love.")
-st.link_button("View Page", "https://www.instagram.com/sammy.cally")
+st.markdown("[👉 View Page](https://www.instagram.com/sammy.cally)")
 
 st.divider()
 
